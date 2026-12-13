@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>CarbonSense | Know your carbon. Keep your pesos.</title>
   <link rel="icon" href="CS.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=10">
   <noscript><style>main section{display:block!important}</style></noscript>
 </head>
 <body>
@@ -52,18 +52,19 @@
         <p style="margin:0">Most carbon calculators rely on Western baselines that overlook shared electric meters, jeepney and tricycle commutes, and LPG or biomass cooking. Without localized tools linking climate action to immediate peso savings, vulnerable households are left out of data-driven mitigation.</p>
       </div>
 
-      <div class="home-photo-pair">
-        <div class="img-slot pair-img-slot">
-          <img src="image1.png" alt="Local Filipino residential neighborhood">
-        </div>
-        <div class="img-slot pair-img-slot">
-          <img src="image0.png" alt="Metro Manila commuting and urban emissions">
+      <div class="band photo-band">
+        <div class="home-photo-pair">
+          <div class="img-slot pair-img-slot">
+            <img src="image1.png" alt="Local Filipino residential neighborhood">
+          </div>
+          <div class="img-slot pair-img-slot">
+            <img src="image0.png" alt="Metro Manila commuting and urban emissions">
+          </div>
         </div>
       </div>
 
-      <div class="band">
-        <h2 style="margin-top:0">Explore the Proposal</h2>
-        <div class="grid explore-grid">
+      <h2>Explore the Proposal</h2>
+      <div class="grid explore-grid">
           <a class="card" href="#plan">
             <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
             <h2>The Proposal</h2>
@@ -94,7 +95,6 @@
             <p class="card-desc">Group 5 project team, assigned roles, and APA references.</p>
             <span class="card-arrow" aria-hidden="true">→</span>
           </a>
-        </div>
       </div>
     </div>
   </section>
@@ -120,10 +120,10 @@
           </div>
         </div>
 
-        <div class="band">
-          <h2 style="margin-top:0">Targets and Indicators Under SDG 13</h2>
-          <p class="note" style="margin-top:0">Click any target below to view its official UN scope and indicators. Our proposal focuses on <strong>Target 13.3</strong>.</p>
+        <h2>Targets and Indicators Under SDG 13</h2>
+        <p class="note" style="margin-top:0">Click any target below to view its official UN scope and indicators. Our proposal focuses on <strong>Target 13.3</strong>.</p>
 
+        <div class="band">
           <details>
             <summary><strong>Target 13.1</strong> — Strengthen resilience and adaptive capacity to climate-related hazards and natural disasters in all countries</summary>
             <p class="note" style="margin:.6rem 0 .25rem;font-weight:700">Indicators</p>
@@ -162,8 +162,11 @@
 
         <h2>Problem Identification</h2>
         <div class="card problem-callout">
-          <p class="eyebrow">Global Goal Intervention · Target 13.3 Climate Education</p>
-          <p style="margin:.35rem 0 0;font-size:1.03rem">The root of the problem is a lack of accessible, localized climate education and practical tools that help everyday Filipinos understand and reduce both their carbon footprint and household expenses. Developing communities tend to be less informed about climate change, and many underestimate the true cost of traditional fuels, which discourages a shift to cleaner cooking. Existing tools make this worse because they are built on data from developed countries and do not reflect how these households actually live. Closing this gap in knowledge and capacity is exactly what <strong>Target 13.3</strong> aims to do.</p>
+          <div class="callout-head">
+            <p class="eyebrow">Global Goal Intervention</p>
+            <span class="stage-badge">Target 13.3 · Climate Education</span>
+          </div>
+          <p style="margin:.55rem 0 0;font-size:1.03rem">The root of the problem is a lack of accessible, localized climate education and practical tools that help everyday Filipinos understand and reduce both their carbon footprint and household expenses. Developing communities tend to be less informed about climate change, and many underestimate the true cost of traditional fuels, which discourages a shift to cleaner cooking. Existing tools make this worse because they are built on data from developed countries and do not reflect how these households actually live. Closing this gap in knowledge and capacity is exactly what <strong>Target 13.3</strong> aims to do.</p>
         </div>
 
         <h2>Context of the Problem</h2>
@@ -285,10 +288,10 @@
       </div>
       <div class="panel on" id="t1">
         <div class="card tech-intro-card" style="border-left:5px solid var(--brand)">
+          <p style="margin:0;font-size:1.03rem"><strong>CarbonSense</strong> is a free, lightweight web tool that works on any smartphone in Filipino and English. A household answers a few everyday questions about electricity, cooking, and commuting, then sees its estimated carbon emissions and energy costs, a 1-to-3-month forecast, and three practical ways to cut both.</p>
           <div class="tech-logo-slot">
             <img src="CS.png" alt="CarbonSense logo">
           </div>
-          <p style="margin:0;font-size:1.03rem"><strong>CarbonSense</strong> is a free, lightweight web tool that works on any smartphone in Filipino and English. A household answers a few everyday questions about electricity, cooking, and commuting, then sees its estimated carbon emissions and energy costs, a 1-to-3-month forecast, and three practical ways to cut both.</p>
         </div>
 
         <h2>How a Household Uses CarbonSense</h2>
@@ -410,19 +413,21 @@
           <p style="margin:.3rem 0 0"><strong>Honest limits:</strong> CarbonSense provides transparent estimates with a range, not exact meter readings, and explains its assumptions openly.</p>
         </div>
 
-        <h2>Infrastructure &amp; Resources</h2>
-        <div class="scroll">
-          <table class="tbl">
-            <thead><tr><th>Type</th><th>What We Need</th><th>Source</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Online tool</strong></td><td>Public domain name, 6 months of web hosting, and automated 100 GB cloud backups</td><td>Purchased (Budget A)</td></tr>
-              <tr><td><strong>Design &amp; teamwork</strong></td><td>Free-tier software for code, UI design, and tracking (GitHub, Figma, Google Workspace)</td><td>Free plans (In-kind)</td></tr>
-              <tr><td><strong>Devices</strong></td><td>4 team laptops and smartphones for development, surveys, and testing</td><td>Team-owned (In-kind)</td></tr>
-              <tr><td><strong>Field tools</strong></td><td>10 plug-in LCD wattmeters to spot-check appliance readings, plus 100 household starter packs</td><td>Purchased (Budget B)</td></tr>
-              <tr><td><strong>Workshop space</strong></td><td>Room with projector and speakers for 5 community workshops</td><td>Partner school / community hall (In-kind)</td></tr>
-              <tr><td><strong>Connectivity</strong></td><td>Field mobile load for the team, low-data web app design, and venue Wi-Fi at workshops</td><td>Purchased (Budget B) &amp; partner</td></tr>
-            </tbody>
-          </table>
+        <div class="band">
+          <h2 style="margin-top:0">Infrastructure &amp; Resources</h2>
+          <div class="scroll">
+            <table class="tbl">
+              <thead><tr><th>Type</th><th>What We Need</th><th>Source</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Online tool</strong></td><td>Public domain name, 6 months of web hosting, and automated 100 GB cloud backups</td><td>Purchased (Budget A)</td></tr>
+                <tr><td><strong>Design &amp; teamwork</strong></td><td>Free-tier software for code, UI design, and tracking (GitHub, Figma, Google Workspace)</td><td>Free plans (In-kind)</td></tr>
+                <tr><td><strong>Devices</strong></td><td>4 team laptops and smartphones for development, surveys, and testing</td><td>Team-owned (In-kind)</td></tr>
+                <tr><td><strong>Field tools</strong></td><td>10 plug-in LCD wattmeters to spot-check appliance readings, plus 100 household starter packs</td><td>Purchased (Budget B)</td></tr>
+                <tr><td><strong>Workshop space</strong></td><td>Room with projector and speakers for 5 community workshops</td><td>Partner school / community hall (In-kind)</td></tr>
+                <tr><td><strong>Connectivity</strong></td><td>Field mobile load for the team, low-data web app design, and venue Wi-Fi at workshops</td><td>Purchased (Budget B) &amp; partner</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
       </div>
@@ -441,7 +446,7 @@
             <p>Energy cost: <b id="cost">₱0</b></p>
             <div id="bars"></div>
             <p id="save"></p>
-            <p class="note">Demo values only. Real carbon values will be listed on the References tab.</p>
+            <p class="note">Illustrative demo estimates only. Final Philippine emission factors (electricity, LPG, and PUVs) will be calibrated during Month 1–3 using DOE NGEF and Las Piñas baseline data.</p>
           </div>
         </div>
       </div>
@@ -562,22 +567,22 @@
         <table class="tbl">
           <thead><tr><th>Budget Item</th><th>Planned Figure</th><th>2025–2026 PH Market Benchmark</th><th>Status &amp; Notes</th></tr></thead>
           <tbody>
-            <tr><td>Domain name (1 year)</td><td>₱1,200</td><td>.com/.org avg. $10–$20/yr (~₱625–₱1,250); .ph domains ₱550–₱1,100/yr (Hostinger PH / Truehost, 2026)</td><td>Grounded</td></tr>
-            <tr><td>Online hosting (6 mos.)</td><td>₱500 / mo</td><td>Shared hosting starts at ₱109/mo (intro) to ~$3–$6/mo (~₱185–₱375/mo); basic VPS starts at $10/mo (~₱625/mo) (Hostinger PH, 2026)</td><td>Grounded (safe for non-promo monthly billing)</td></tr>
-            <tr><td>Data backup &amp; storage (6 mos.)</td><td>₱150 / mo (₱119/mo in table)</td><td>Google One PH (updated Feb 2025): ₱119/mo (100 GB) or ₱179/mo (200 GB)</td><td>Grounded (set to ₱119/mo in itemized table)</td></tr>
-            <tr><td>Printed survey &amp; consent forms</td><td>₱15 / set</td><td>Inkjet B&amp;W A4 printing: ₱5.00/page one-sided (VJ Graphic Arts / iPublishPH) → 3-page packet = ₱15</td><td>Exact match</td></tr>
-            <tr><td>Team mobile load (4 × 6 mos.)</td><td>₱200 / mo</td><td>Globe GoEXTRA199 (₱199 / 15 days) or two Go+99 promos (₱99 / 7 days each); full 30-day GoSURF299 is ₱299 (Globe, Dec 2026)</td><td>Grounded for field-week load (bump to ₱299 if 24/7 monthly data is needed)</td></tr>
-            <tr><td>Field transportation</td><td>₱100 / visit</td><td>LTFRB fares effective Sept 28, 2026: ₱14 traditional jeepney, ₱17 modern jeepney (first 4 km), ₱15–₱18 city bus; round-trip multi-ride commute in Las Piñas fits ₱60–₱100</td><td>Grounded</td></tr>
-            <tr><td>Household starter pack (LED bulb + tip card)</td><td>₱110 / pack</td><td>9W LED bulbs in Metro Manila: ₱85 (Ingco) to ₱95 (Firefly) + ₱10 colored A4 tip card = ₱95–₱105</td><td>Exact match</td></tr>
+            <tr><td>Domain name (1 year)</td><td>₱1,200</td><td>.com/.org avg. $10–$20/yr (~₱625–₱1,250); .ph domains ₱550–₱1,100/yr (Hostinger PH / Truehost, 2026)</td><td>Within market range</td></tr>
+            <tr><td>Online hosting (6 mos.)</td><td>₱500 / mo</td><td>Shared hosting starts at ₱109/mo (intro) to ~$3–$6/mo (~₱185–₱375/mo); basic VPS starts at $10/mo (~₱625/mo) (Hostinger PH, 2026)</td><td>Within market range (safe for non-promo monthly billing)</td></tr>
+            <tr><td>Data backup &amp; storage (6 mos.)</td><td>₱150 / mo (₱119/mo in table)</td><td>Google One PH (updated Feb 2025): ₱119/mo (100 GB) or ₱179/mo (200 GB)</td><td>Within market range (set to ₱119/mo in itemized table)</td></tr>
+            <tr><td>Printed survey &amp; consent forms</td><td>₱15 / set</td><td>Inkjet B&amp;W A4 printing: ₱5.00/page one-sided (VJ Graphic Arts / iPublishPH) → 3-page packet = ₱15</td><td>Matches published rate</td></tr>
+            <tr><td>Team mobile load (4 × 6 mos.)</td><td>₱200 / mo</td><td>Globe GoEXTRA199 (₱199 / 15 days) or two Go+99 promos (₱99 / 7 days each); full 30-day GoSURF299 is ₱299 (Globe, Dec 2026)</td><td>Within market range for field-week load (bump to ₱299 if 24/7 monthly data is needed)</td></tr>
+            <tr><td>Field transportation</td><td>₱100 / visit</td><td>LTFRB fares effective Sept 28, 2026: ₱14 traditional jeepney, ₱17 modern jeepney (first 4 km), ₱15–₱18 city bus; round-trip multi-ride commute in Las Piñas fits ₱60–₱100</td><td>Within market range</td></tr>
+            <tr><td>Household starter pack (LED bulb + tip card)</td><td>₱110 / pack</td><td>9W LED bulbs in Metro Manila: ₱85 (Ingco) to ₱95 (Firefly) + ₱10 colored A4 tip card = ₱95–₱105</td><td>Matches published rate</td></tr>
             <tr><td>Plug-in energy meters (10 units)</td><td>₱350 / unit (₱470/unit in table)</td><td>Digital LCD plug-in watt/power meters on Lazada PH &amp; Shopee currently start at ₱459–₱468/unit</td><td>Adjusted to ₱470/unit in itemized table</td></tr>
-            <tr><td>Workshop snacks (125 pax)</td><td>₱75 / person</td><td>Fast-food solo snacks sit at ₱55–₱80 (e.g., Jollibee PH 2026 menu); local bakery sandwich + drink fits ₱75, while fast-food combo with drink is ₱95–₱102</td><td>Grounded for local merienda ("local bakery pack + water")</td></tr>
-            <tr><td>Printed handouts (125 sets)</td><td>₱12 / set</td><td>Two-sided B&amp;W A4 is ₱9.50/sheet; one-sided colored A4 is ₱10.00/sheet (VJ Graphic Arts)</td><td>Grounded</td></tr>
-            <tr><td>Tarpaulin banner (1 pc)</td><td>₱600</td><td>Standard tarpaulin printing is ₱25/sq ft → a 4 × 6 ft banner is ₱600 (KayaPrint PH &amp; Dasha Invitations, Oct–Dec 2026)</td><td>Exact match</td></tr>
-            <tr><td>Workshop supplies</td><td>₱1,000</td><td>Local 2025 supply rates: permanent markers (~₱20), manila paper (₱20/sheet), folders (₱15–₱18), tape (₱10), bond paper</td><td>Grounded</td></tr>
-            <tr><td>Ambassador allowance (50 sessions)</td><td>₱150 / session</td><td>Round-trip Las Piñas PUV fare (~₱30–₱50 under Sept 2026 LTFRB rates) + basic packed meal (~₱100–₱120)</td><td>Grounded</td></tr>
-            <tr><td>Pre/post tests &amp; feedback forms</td><td>₱5 / form</td><td>B&amp;W A4 1-sided print = ₱5.00/page (VJ Graphic Arts)</td><td>Exact match</td></tr>
-            <tr><td>Final report printing &amp; binding</td><td>₱250 / copy</td><td>Wire-o/ring/soft binding (21–60 pages) is ₱30–₱100 + ~30–40 B&amp;W pages at ₱5/page = ₱180–₱250</td><td>Grounded</td></tr>
-            <tr><td>Social media promotion</td><td>₱2,000</td><td>Meta Ads PH (2025–2026): avg. ₱87 CPM (per 1,000 impressions) &amp; ₱4.70 CPC, plus 12% VAT under RA 12023 (Anahaw Digital, 2026) → ₱2,000 buys ~20,000 local impressions</td><td>Grounded</td></tr>
+            <tr><td>Workshop snacks (125 pax)</td><td>₱75 / person</td><td>Fast-food solo snacks sit at ₱55–₱80 (e.g., Jollibee PH 2026 menu); local bakery sandwich + drink fits ₱75, while fast-food combo with drink is ₱95–₱102</td><td>Within market range for local merienda ("local bakery pack + water")</td></tr>
+            <tr><td>Printed handouts (125 sets)</td><td>₱12 / set</td><td>Two-sided B&amp;W A4 is ₱9.50/sheet; one-sided colored A4 is ₱10.00/sheet (VJ Graphic Arts)</td><td>Within market range</td></tr>
+            <tr><td>Tarpaulin banner (1 pc)</td><td>₱600</td><td>Standard tarpaulin printing is ₱25/sq ft → a 4 × 6 ft banner is ₱600 (KayaPrint PH &amp; Dasha Invitations, Oct–Dec 2026)</td><td>Matches published rate</td></tr>
+            <tr><td>Workshop supplies</td><td>₱1,000</td><td>Local 2025 supply rates: permanent markers (~₱20), manila paper (₱20/sheet), folders (₱15–₱18), tape (₱10), bond paper</td><td>Within market range</td></tr>
+            <tr><td>Ambassador allowance (50 sessions)</td><td>₱150 / session</td><td>Round-trip Las Piñas PUV fare (~₱30–₱50 under Sept 2026 LTFRB rates) + basic packed meal (~₱100–₱120)</td><td>Within market range</td></tr>
+            <tr><td>Pre/post tests &amp; feedback forms</td><td>₱5 / form</td><td>B&amp;W A4 1-sided print = ₱5.00/page (VJ Graphic Arts)</td><td>Matches published rate</td></tr>
+            <tr><td>Final report printing &amp; binding</td><td>₱250 / copy</td><td>Wire-o/ring/soft binding (21–60 pages) is ₱30–₱100 + ~30–40 B&amp;W pages at ₱5/page = ₱180–₱250</td><td>Within market range</td></tr>
+            <tr><td>Social media promotion</td><td>₱2,000</td><td>Meta Ads PH (2025–2026): avg. ₱87 CPM (per 1,000 impressions) &amp; ₱4.70 CPC, plus 12% VAT under RA 12023 (Anahaw Digital, 2026) → ₱2,000 buys ~20,000 local impressions</td><td>Within market range</td></tr>
           </tbody>
         </table>
       </div>
@@ -749,6 +754,7 @@
           <li class="card">Anahaw Digital. (2026). <em>Ad costs Philippines 2026: Facebook, Google &amp; TikTok ad cost index</em>.<a class="ref-link" href="https://www.anahawdigital.com/philippine-ad-cost-index/" target="_blank" rel="noopener noreferrer">https://www.anahawdigital.com/philippine-ad-cost-index/</a></li>
           <li class="card">Asian Development Bank. (2021). <em>Increasing access to clean cooking in the Philippines: Challenges and prospects</em>.<a class="ref-link" href="https://www.adb.org/publications/increasing-access-clean-cooking-philippine-perspective" target="_blank" rel="noopener noreferrer">https://www.adb.org/publications/increasing-access-clean-cooking-philippine-perspective</a></li>
           <li class="card">Calculators.ph. (2026, November). <em>New jeepney and bus fare 2026</em>.<a class="ref-link" href="https://calculators.ph/new-jeepney-bus-fare-philippines-2026/" target="_blank" rel="noopener noreferrer">https://calculators.ph/new-jeepney-bus-fare-philippines-2026/</a></li>
+          <li class="card">Department of Energy. (2026). <em>National Grid Emission Factor (NGEF)</em>.<a class="ref-link" href="https://doe.gov.ph/national-grid-emission-factor" target="_blank" rel="noopener noreferrer">https://doe.gov.ph/national-grid-emission-factor</a></li>
           <li class="card">Globe Telecom. (2026, December). <em>The ultimate list of Globe prepaid data promos</em>.<a class="ref-link" href="https://www.globe.com.ph/blog/ultimate-list-globe-prepaid-data-promos" target="_blank" rel="noopener noreferrer">https://www.globe.com.ph/blog/ultimate-list-globe-prepaid-data-promos</a></li>
           <li class="card">Hoffmann, R., &amp; Muttarak, R. (2020). Greening through schooling: Understanding the link between education and pro-environmental behavior in the Philippines. <em>Environmental Research Letters</em>, <em>15</em>(1), 014009.<a class="ref-link" href="https://doi.org/10.1088/1748-9326/ab5ea0" target="_blank" rel="noopener noreferrer">https://doi.org/10.1088/1748-9326/ab5ea0</a></li>
           <li class="card">Hostinger Philippines. (2026). <em>12 best web hosting providers in 2026</em>.<a class="ref-link" href="https://www.hostinger.com/ph/tutorials/best-web-hosting/" target="_blank" rel="noopener noreferrer">https://www.hostinger.com/ph/tutorials/best-web-hosting/</a></li>

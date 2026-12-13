@@ -5,7 +5,7 @@
   --sage:#82A663;        /* sage green: dashed borders, subtle accents */
   --lime:#BCE08A;        /* light lime: soft highlights, hover accents */
   --accent:#ECE8A3;      /* pale yellow: warm highlights */
-  --band:#F5F2C9;        /* soft cream-yellow tint for alternating sections */
+  --band:#D3E3BA;        /* section band bg — options: #F5F2C9 | #F5F3C9 | #F5F2C9 */
   --bg:#FAF9EE;          /* warm cream page background */
   --border:#D6E3C5;      /* soft sage-tinted card borders */
   --text:#1C4A1B;        /* deep forest text for strong contrast */
@@ -41,6 +41,7 @@ main section{display:none;min-height:calc(100vh - 150px)}
 main section.view{display:block}
 .wrap{max-width:1000px;margin:auto;padding:1.5rem 1rem 2.5rem}
 .band{background:var(--band);border:1px solid #E4DFAA;border-radius:16px;padding:1.25rem;margin:1.5rem 0}
+.band>details:first-child{margin-top:0}
 .banner{
   display:flex;align-items:flex-end;
   padding:1.5rem max(1rem,calc((100% - 1000px)/2));
@@ -94,15 +95,17 @@ a.card:hover svg{transform:scale(1.12);filter:drop-shadow(0 0 6px rgba(130,166,9
 .img-slot{background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.85rem;text-align:center}
 .img-slot img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .home-about-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:stretch}
-.home-img-slot{min-height:190px;background:transparent;border:none;padding:0}
-.home-img-slot img{border-radius:12px}
-.home-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+.home-img-slot{position:relative;min-height:190px;background:#fff;border:1px solid var(--border);border-radius:12px}
+.home-img-slot img{position:absolute;inset:.35rem;width:calc(100% - .7rem);height:calc(100% - .7rem);object-fit:cover;object-position:center;border-radius:9px}
+.photo-band{padding:1rem;margin:1.25rem 0}
+.home-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .pair-img-slot{height:220px;background:#F3F8EB}
 .media-card{padding:0;overflow:hidden}
 .card-media{width:100%;height:165px;background:#F3F8EB;overflow:hidden;border-bottom:1px solid var(--border)}
 .card-media img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .card-body{padding:1rem;display:flex;flex-direction:column;align-items:flex-start;flex:1}
-.tech-intro-card{display:flex;align-items:center;gap:1.25rem}
+.tech-intro-card{display:flex;align-items:center;justify-content:space-between;gap:1.25rem}
+.tech-intro-card p{flex:1;text-align:justify}
 .tech-logo-slot{flex:0 0 84px;height:84px;background:#F3F8EB;border:1px solid var(--border);border-radius:12px;padding:.55rem;display:flex;align-items:center;justify-content:center}
 .tech-logo-slot img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
 
@@ -114,7 +117,8 @@ a.card:hover svg{transform:scale(1.12);filter:drop-shadow(0 0 6px rgba(130,166,9
 /* Problem & Context callout styling */
 .eyebrow{margin:0;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand)}
 .card-subhead{font-size:1.05rem;margin:.3rem 0 0;color:var(--forest)}
-.problem-callout{border-left:5px solid var(--brand);background:#F3F8EB}
+.problem-callout{border-left:5px solid var(--brand);background:#fff}
+.callout-head{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
 
 /* Vision Roadmap timeline rail & subtle stage progression */
 .roadmap-head{margin-top:1.5rem}
@@ -127,7 +131,7 @@ a.card:hover svg{transform:scale(1.12);filter:drop-shadow(0 0 6px rgba(130,166,9
 .rail-dot.dot-long{background:#CFC281}
 .stage-next{background:#E8F2E4;color:#2E5D2B;border-color:#C3D9BC}
 .stage-long{background:#F6F0D1;color:#6E5A17;border-color:#E0D39A}
-.roadmap-card{display:flex;flex-direction:column}
+.roadmap-card{display:flex;flex-direction:column;align-items:flex-start}
 .roadmap-card.active-stage{border:2px solid var(--brand)}
 .roadmap-card.next-stage{border:1px solid #C3D9BC}
 .roadmap-card.long-stage{border:1px solid #E2D9AA}
@@ -223,7 +227,7 @@ footer a{color:var(--accent)}
 .demo input[type=range]{padding:0;accent-color:var(--brand);cursor:pointer}
 .big{margin:0}.big b{font-size:2rem;color:var(--brand)}
 .note{opacity:.8}
-.brow{display:flex;align-items:center;gap:.5rem;margin:.3rem 0}
+.brow{display:flex;align-items:center;gap:.5rem;margin:.3rem 0;white-space:nowrap}
 .brow span{min-width:8.5rem}.brow i{display:block;height:.9rem;border-radius:4px;min-width:2px}
 .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--forest);padding:.5rem 1rem;z-index:10}.skip:focus{left:0}
 .scroll{overflow-x:auto}.tbl{width:100%;border-collapse:collapse;background:#fff;min-width:560px}
